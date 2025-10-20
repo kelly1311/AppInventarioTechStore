@@ -294,16 +294,6 @@ try {
 
 ---
 
-## Autor
-
-**Estudiante de Ingeniería en Desarrollo de Software**
-Tecnológico de Antioquia - Institución Universitaria
-Segundo Semestre - Construcción de Software I
-Profesor: Ricardo Jose Montes Barba
-Año: 2025
-
----
-
 ## Licencia
 
 Proyecto de uso académico y educativo.
