@@ -1,0 +1,291 @@
+================================================================================
+TECHSTORE - INSTRUCCIONES DE INSTALACIÓN Y EJECUCIÓN
+================================================================================
+
+PROYECTO: Sistema de Gestión de Tienda Física TechStore
+AUTOR: Estudiante de Ingeniería en Desarrollo de Software
+INSTITUCIÓN: Tecnológico de Antioquia
+CURSO: Construcción de Software I - Segundo Semestre
+PROFESOR: Ricardo Jose Montes Barba
+FECHA: Octubre 2025
+
+================================================================================
+REQUISITOS PREVIOS
+================================================================================
+
+1. Java JDK 8 o superior instalado
+   - Verificar: abrir CMD y ejecutar: java -version
+   - Si no está instalado: descargar de https://www.oracle.com/java/technologies/downloads/
+
+2. Maven 3.6+ instalado (opcional pero recomendado)
+   - Verificar: abrir CMD y ejecutar: mvn -version
+   - Si no está instalado: descargar de https://maven.apache.org/download.cgi
+
+3. IDE recomendado (opcional):
+   - NetBeans
+   - IntelliJ IDEA
+   - Eclipse
+   - Visual Studio Code con extensión de Java
+
+================================================================================
+OPCIÓN 1: EJECUCIÓN CON MAVEN (RECOMENDADO)
+================================================================================
+
+1. Abrir CMD (Símbolo del sistema) o PowerShell
+
+2. Navegar a la carpeta del proyecto:
+   cd "C:\Users\KELLY\OneDrive - Tecnologico de Antioquia Institucion Universitaria\Documentos\Tecnologico\ConstruccionSoftware\TechStore"
+
+3. Descargar dependencias (solo primera vez):
+   mvn clean install
+
+4. Compilar el proyecto:
+   mvn clean compile
+
+5. Ejecutar la aplicación:
+   mvn exec:java -Dexec.mainClass="com.techstore.Main"
+
+6. (Opcional) Crear JAR ejecutable:
+   mvn clean package
+   java -jar target/TechStore-1.0-SNAPSHOT.jar
+
+================================================================================
+OPCIÓN 2: EJECUCIÓN CON UN IDE
+================================================================================
+
+NETBEANS:
+1. File → Open Project
+2. Seleccionar la carpeta "TechStore"
+3. Esperar a que Maven descargue las dependencias
+4. Clic derecho en el proyecto → Run
+
+INTELLIJ IDEA:
+1. File → Open
+2. Seleccionar la carpeta "TechStore"
+3. Esperar a que Maven descargue las dependencias
+4. Buscar Main.java → Clic derecho → Run 'Main.main()'
+
+ECLIPSE:
+1. File → Import → Maven → Existing Maven Projects
+2. Seleccionar la carpeta "TechStore"
+3. Esperar a que Maven descargue las dependencias
+4. Buscar Main.java → Clic derecho → Run As → Java Application
+
+================================================================================
+OPCIÓN 3: COMPILACIÓN MANUAL (SIN MAVEN)
+================================================================================
+
+1. Descargar Gson manualmente:
+   - Ir a: https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/
+   - Descargar: gson-2.10.1.jar
+   - Colocar el archivo en la carpeta "TechStore\lib"
+
+2. Abrir CMD y navegar a la carpeta del proyecto:
+   cd "C:\Users\KELLY\OneDrive - Tecnologico de Antioquia Institucion Universitaria\Documentos\Tecnologico\ConstruccionSoftware\TechStore"
+
+3. Crear carpeta para archivos compilados:
+   mkdir bin
+
+4. Compilar todos los archivos Java:
+   javac -cp "lib\gson-2.10.1.jar" -d bin src\com\techstore\**\*.java
+
+5. Ejecutar la aplicación:
+   java -cp "bin;lib\gson-2.10.1.jar" com.techstore.Main
+
+================================================================================
+ESTRUCTURA DEL PROYECTO
+================================================================================
+
+TechStore/
+├── src/com/techstore/
+│   ├── Main.java                    ← CLASE PRINCIPAL (punto de entrada)
+│   ├── model/                       ← MODELOS (entidades del negocio)
+│   │   ├── Producto.java            ← Clase abstracta (ABSTRACCIÓN)
+│   │   ├── ProductoFisico.java      ← Hereda de Producto (HERENCIA)
+│   │   ├── ServicioDigital.java     ← Hereda de Producto (HERENCIA)
+│   │   ├── Cliente.java
+│   │   ├── Venta.java
+│   │   └── ... (otros modelos)
+│   ├── service/                     ← SERVICIOS (lógica de negocio)
+│   │   ├── InventarioService.java
+│   │   ├── ClienteService.java
+│   │   └── VentaService.java
+│   ├── util/                        ← UTILIDADES
+│   │   ├── ArchivoException.java    ← Excepción personalizada
+│   │   ├── GsonManager.java         ← Manejo de JSON
+│   │   └── Validaciones.java
+│   └── gui/                         ← INTERFAZ GRÁFICA (JFrame)
+│       ├── MenuPrincipalFrame.java  ← Ventana principal
+│       ├── InventarioFrame.java
+│       ├── ClienteFrame.java
+│       ├── VentaFrame.java
+│       └── ReporteFrame.java
+├── data/                            ← DATOS (archivos JSON)
+│   ├── productos.json
+│   ├── clientes.json
+│   └── ventas.json
+├── pom.xml                          ← Configuración Maven
+└── README.md                        ← Documentación completa
+
+================================================================================
+PRIMERA EJECUCIÓN
+================================================================================
+
+Al ejecutar la aplicación por primera vez:
+
+1. Se creará automáticamente la carpeta "data"
+2. Se cargarán datos de ejemplo:
+   - 7 productos (5 físicos + 2 servicios digitales)
+   - 3 clientes registrados
+3. Se mostrará el menú principal con las opciones:
+   - Gestión de Inventario
+   - Gestión de Clientes
+   - Proceso de Venta
+   - Reportes
+   - Salir
+
+================================================================================
+DATOS DE EJEMPLO INCLUIDOS
+================================================================================
+
+PRODUCTOS FÍSICOS:
+- LAP001: Laptop Dell Inspiron 15 (Con oferta 10%)
+- PHONE001: Samsung Galaxy S23
+- ACC001: Mouse Logitech MX Master 3
+- PER001: Teclado Mecánico Corsair K95
+- COMP001: Memoria RAM DDR4 16GB
+
+SERVICIOS DIGITALES:
+- SERV001: Instalación de Windows 11
+- SERV002: Licencia Microsoft Office 365
+
+CLIENTES:
+- CLI-001: María González (1234567890)
+- CLI-002: Carlos Rodríguez (9876543210)
+- CLI-003: Ana Martínez (5555555555)
+
+================================================================================
+USO BÁSICO DE LA APLICACIÓN
+================================================================================
+
+1. AGREGAR UN PRODUCTO:
+   Menú Principal → Gestión de Inventario → Agregar Producto
+   → Completar formulario → Guardar
+
+2. REGISTRAR UN CLIENTE:
+   Menú Principal → Gestión de Clientes → Agregar Cliente
+   → Completar datos → Guardar
+
+3. REALIZAR UNA VENTA:
+   Menú Principal → Proceso de Venta
+   → (Opcional) Seleccionar Cliente
+   → Agregar Productos al carrito
+   → Procesar Pago → Seleccionar método de pago
+   → Ver factura generada
+
+4. VER REPORTES:
+   Menú Principal → Reportes
+   → Seleccionar tipo de reporte
+
+5. SALIR Y GUARDAR:
+   Menú Principal → Salir
+   → Los datos se guardan automáticamente en archivos JSON
+
+================================================================================
+CONCEPTOS POO IMPLEMENTADOS
+================================================================================
+
+1. ENCAPSULAMIENTO:
+   - Atributos privados en todas las clases
+   - Acceso mediante getters y setters
+   - Ejemplo: Cliente.java, Producto.java
+
+2. HERENCIA:
+   - ProductoFisico y ServicioDigital heredan de Producto
+   - Reutilización de código
+   - Ubicación: src/com/techstore/model/
+
+3. POLIMORFISMO:
+   - Método calcularPrecioFinal() implementado diferente en cada subclase
+   - ProductoFisico: aplica descuentos
+   - ServicioDigital: NO aplica descuentos
+
+4. ABSTRACCIÓN:
+   - Clase abstracta Producto
+   - Métodos abstractos que deben implementarse
+
+5. MANEJO DE EXCEPCIONES:
+   - Excepción personalizada: ArchivoException
+   - Try-catch en toda la aplicación
+   - Ubicación: src/com/techstore/util/ArchivoException.java
+
+================================================================================
+ARCHIVOS JSON (PERSISTENCIA DE DATOS)
+================================================================================
+
+Los datos se guardan automáticamente al salir en:
+
+data/productos.json    → Inventario de productos
+data/clientes.json     → Base de datos de clientes
+data/ventas.json       → Historial de ventas
+
+Estos archivos se crean automáticamente y pueden ser editados manualmente
+si se desea (formato JSON).
+
+================================================================================
+SOLUCIÓN DE PROBLEMAS
+================================================================================
+
+PROBLEMA: "Error: No se encuentra la clase Main"
+SOLUCIÓN: Verificar que estás en la carpeta correcta del proyecto
+
+PROBLEMA: "Error: No se encuentra Gson"
+SOLUCIÓN: Ejecutar: mvn clean install
+
+PROBLEMA: "La aplicación no inicia"
+SOLUCIÓN:
+  1. Verificar que Java esté instalado: java -version
+  2. Verificar que el JAVA_HOME esté configurado
+  3. Compilar nuevamente: mvn clean compile
+
+PROBLEMA: "No se guardan los datos"
+SOLUCIÓN: Verificar permisos de escritura en la carpeta "data"
+
+PROBLEMA: "Interfaz gráfica no se ve bien"
+SOLUCIÓN: El Look and Feel se ajusta automáticamente al sistema operativo
+
+================================================================================
+CONTACTO Y SOPORTE
+================================================================================
+
+Para preguntas sobre el proyecto:
+- Contactar al profesor: Ricardo Jose Montes Barba
+- Revisar el archivo README.md para documentación completa
+- Revisar los comentarios en el código fuente
+
+================================================================================
+IMPORTANTE - ANTES DE ENTREGAR EL PROYECTO
+================================================================================
+
+1. ✅ Verificar que el proyecto compila sin errores
+2. ✅ Probar todas las funcionalidades:
+   - Gestión de inventario (agregar, editar, eliminar)
+   - Gestión de clientes (registrar, buscar, puntos)
+   - Proceso de venta completo
+   - Reportes
+3. ✅ Verificar que se guardan y cargan los datos correctamente
+4. ✅ Revisar que todos los archivos Java estén comentados
+5. ✅ Incluir el README.md con la documentación
+6. ✅ Crear un ZIP con todo el proyecto
+
+================================================================================
+LICENCIA
+================================================================================
+
+Este proyecto es de uso académico y educativo.
+Tecnológico de Antioquia - Institución Universitaria
+Año 2025
+
+================================================================================
+¡GRACIAS POR USAR TECHSTORE!
+================================================================================

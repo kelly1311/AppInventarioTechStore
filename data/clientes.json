@@ -1,0 +1,41 @@
+[
+  {
+    "id": "CLI-001",
+    "nombre": "Kelly restrepo",
+    "cedula": "123456",
+    "telefono": "345234",
+    "direccion": "Calle 1",
+    "puntosFidelidad": 205649,
+    "historialCompras": [
+      "FACT-20251019-001",
+      "FACT-20251019-003",
+      "FACT-20251019-005",
+      "FACT-20251019-006"
+    ]
+  },
+  {
+    "id": "CLI-002",
+    "nombre": "Maria",
+    "cedula": "2345432",
+    "telefono": "095637",
+    "direccion": "Calle 2",
+    "puntosFidelidad": 186829,
+    "historialCompras": [
+      "FACT-20251019-002",
+      "FACT-20251019-004",
+      "FACT-20251019-007"
+    ]
+  },
+  {
+    "id": "CLI-003",
+    "nombre": "Pablo",
+    "cedula": "98654",
+    "telefono": "345678",
+    "direccion": "Call3 33",
+    "puntosFidelidad": 243948,
+    "historialCompras": [
+      "FACT-20251019-008",
+      "FACT-20251019-009"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "tipo": "FISICO",
+    "nombre": "Audifonos Inalambricos",
+    "precio": 20000.0,
+    "codigoBarras": "12345678990",
+    "categoria": "ACCESORIOS",
+    "descuentoPorcentaje": 0.0,
+    "stock": 6,
+    "ubicacionTienda": "",
+    "fechaIngreso": "2025-10-19"
+  },
+  {
+    "tipo": "FISICO",
+    "nombre": "Estuche Samsung",
+    "precio": 20000.0,
+    "codigoBarras": "135790753",
+    "categoria": "ACCESORIOS",
+    "descuentoPorcentaje": 0.0,
+    "stock": 9,
+    "ubicacionTienda": "",
+    "fechaIngreso": "2025-10-19"
+  },
+  {
+    "tipo": "FISICO",
+    "nombre": "Estuche Iphone 16",
+    "precio": 30000.0,
+    "codigoBarras": "10986632",
+    "categoria": "ACCESORIOS",
+    "descuentoPorcentaje": 0.0,
+    "stock": 7,
+    "ubicacionTienda": "",
+    "fechaIngreso": "2025-10-19"
+  },
+  {
+    "tipo": "FISICO",
+    "nombre": "Samsung A36",
+    "precio": 999999.0,
+    "codigoBarras": "0987654321",
+    "categoria": "SMARTPHONES",
+    "descuentoPorcentaje": 0.0,
+    "stock": 8,
+    "ubicacionTienda": "",
+    "fechaIngreso": "2025-10-19"
+  },
+  {
+    "tipo": "FISICO",
+    "nombre": "Iphone 16",
+    "precio": 999999.0,
+    "codigoBarras": "086423589754",
+    "categoria": "SMARTPHONES",
+    "descuentoPorcentaje": 0.0,
+    "stock": 7,
+    "ubicacionTienda": "",
+    "fechaIngreso": "2025-10-19"
+  },
+  {
+    "tipo": "DIGITAL",
+    "nombre": "Install APP Inventario",
+    "precio": 500000.0,
+    "codigoBarras": "12323456789",
+    "categoria": "SERVICIOS_TECNICOS",
+    "descuentoPorcentaje": 0.0,
+    "duracionMinutos": 120,
+    "descripcion": "Instalcion de aplicacion gestion inventario"
+  },
+  {
+    "tipo": "FISICO",
+    "nombre": "Iphone 17",
+    "precio": 999999.0,
+    "codigoBarras": "12347890",
+    "categoria": "SMARTPHONES",
+    "descuentoPorcentaje": 0.0,
+    "stock": 5,
+    "ubicacionTienda": "Pasillo 3, Estante A",
+    "fechaIngreso": "2025-10-19"
+  }
+]
